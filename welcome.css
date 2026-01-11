@@ -1,0 +1,100 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  background-color: #F5C5E7;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #333;
+}
+
+nav a:hover {
+    border-bottom: 3px solid #a25fa3;
+}
+
+.icons i {
+    margin-left: 15px;
+    color: #787878;
+}
+.back-button {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background-color: transparent;
+  color: #7D3268;
+  border: 2px solid #7D3268;
+  padding: 0.5rem 1rem;
+  border-radius: 0.375rem;
+  cursor: pointer;
+  transition: 0.3s;
+  z-index: 10;
+}
+
+.back-button:hover {
+  background-color: #b874a5;
+  color: #fff;
+}
+.container {
+  flex: 1;
+  width: 90%;
+  max-width: 1100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: auto;
+  gap: 20px;
+}
+
+.welcome-text {
+  text-align: center;
+  font-size: 4rem;
+  font-weight: 800;
+  color: #7D3268;
+}
+
+.welcome-img {
+  width: 45%;
+  max-width: 400px;
+  border-radius: 15px;
+  object-fit: cover;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
+
+
+  .welcome-text {
+    font-size: 2.8rem;
+  }
+
+  .welcome-img {
+    width: 80%;
+  }
+}

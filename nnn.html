@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="nnn.css">
+  <title>Create New Password</title>
+</head>
+<body>
+
+  <button id="backButton" class="back-button" onclick="window.location.href='OTP.html'">Back</button>
+
+  <form id="myForm" class="form-container">
+    <h1>Create New Password</h1>
+    <p>Your new password must be unique from those previously used.</p>
+
+    <input type="password" id="password" placeholder="New Password" required>
+    <input type="password" id="confirmPassword" placeholder="Confirm New Password" required>
+
+   
+    <button id="resetBtn" class="submit" onclick="window.location.href='OTP.html'">Reset Password</button>
+
+    <div class="confirmation" id="confirmation">
+      ✅ Password successfully reset!
+    </div>
+  </form>
+
+  <script src="nnn.js"></script>
+</body>
+</html>

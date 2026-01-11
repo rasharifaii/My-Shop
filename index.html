@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trendo</title>
+    <link rel="stylesheet" href="shop.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- NAV -->
+    <header>
+        <div class="logo"><i class="fa-solid fa-bag-shopping"></i> Trendo</div>
+        <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#shop">Shop</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+
+        <div class="icons">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <i id="userIcon" class="fa-solid fa-user"></i>
+        </div>
+    </header>
+    <!-- HERO -->
+  <section id="home" class="hero">
+        <div class="text">
+            <p class="tag">OUTFIT OF THE DAY</p>
+            <h1>ALL YOUR<br><span>STYLES ARE HERE</span></h1>
+            <p class="desc">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                Id et sed ac mauris, adipiscing tincidunt amet vel at.
+            </p>
+
+
+            <div class="buttonss">
+                <button class="start-shop" onclick="window.location.href='shop.html'">
+                    Start Shopping
+                </button>
+            </div>
+        </div>
+
+        <div class="phone">
+            <img src="My Phone.png" alt="">
+        </div>
+    </section>
+
+
+    <!-- PRODUCTS -->
+<section id="shop" class="products flex">
+
+        <div class="card">
+            <img src="Basic Top.png">
+            <h3>Basic Top</h3>
+            <p class="price">7$</p>
+            <div class="colors">
+                <span>S</span><span>M</span><span>L</span><span>XL</span>
+            </div>
+            <p class="rate"><i class="fa-solid fa-star"></i>4.6</p>
+        </div>
+
+        <div class="card">
+            <img src="pant.jpg">
+            <h3>Cream Pant</h3>
+            <p class="price">12$</p>
+            <div class="colors">
+                <span>S</span><span>M</span><span>L</span><span>XL</span>
+            </div>
+            <p class="rate"><i class="fa-solid fa-star"></i>4.5</p>
+        </div>
+
+        <div class="card">
+            <img src="Blazer.png">
+            <h3>Blazer</h3>
+            <p class="price">20$</p>
+            <div class="colors">
+                <span>S</span><span>M</span><span>L</span><span>XL</span>
+            </div>
+            <p class="rate"><i class="fa-solid fa-star"></i>4.8</p>
+        </div>
+
+        </div>
+    </section>
+
+
+<section id="about" class="About">
+        <div class="about-text">
+            <h1 class="Tagg">About <span>TRENDO</span></h1>
+            <P class="aboutt"> Trendo, we believe fashion is more than just clothes , it's a statement.
+
+                Since <span class="date">2022</span> we've been curating trendy outfits that let you express yourself
+                with confidence and style.
+                From casual streetwear to chic essentials, our collections are designed for trendsetters who love to
+                stand out.</P>
+    </section>
+
+<section id="contact" class="contact">
+        <h2 class="heading">Contact<span> US</span></h2>
+        <form action="https://formspree.io/f/manbyyld" method="POST" class="contact-form">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" rows="6" placeholder="Your Message" required></textarea>
+            <button type="submit" class="send">Send Message</button>
+        </form>
+    </section>
+
+    <footer class="footer">
+        <div class="social">
+            <a href="https://www.instagram.com/"> <i class="fa-brands fa-instagram"></i></a>
+            <a href="https://github.com/rasharifaii"><i class="fab fa-github"></i> </a>
+            <a href="mailto:rasha.alrifaii02@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+            <p>© 2026 Rasha AL Rifaii | All Rights Reserved</p>
+        </div>
+        <script>
+    const userIcon = document.getElementById('userIcon');
+
+    userIcon.addEventListener('click', function() {
+        window.location.href = 'acc.html';
+    });
+</script>
+
+</body>
+
+</html>

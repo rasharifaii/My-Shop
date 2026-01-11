@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="sss.css" />
+  <title>Register</title>
+</head>
+
+<body>
+<button id="backButton" class="back-button"onclick="window.location.href='acc.html'">Back</button>
+
+
+  <div class="ccc">
+    <form class="sss" id="registerForm">
+      <h2>Please Fill Out The Form To Register!</h2>
+
+      <div class="input-group">
+        <label for="Full-Name">Full Name</label>
+        <input type="text" id="Full-Name" placeholder="" required>
+      </div>
+
+      <div class="input-group">
+        <label for="Username">Username</label>
+        <input type="text" id="Username" placeholder="" required>
+      </div>
+
+      <div class="input-group">
+        <label for="Email">Email</label>
+        <input type="email" id="Email" placeholder="" required>
+      </div>
+
+      <div class="input-group">
+        <label for="Password">Password</label>
+        <input type="password" id="Password" placeholder="" required>
+      </div>
+
+      <div class="input-group">
+        <label for="Confirm-Password">Confirm Password</label>
+        <input type="password" id="Confirm-Password" placeholder="" required>
+      </div>
+
+      <p id="error" style="color:red; font-size:14px;"></p>
+    <button id="resetBtn" class="link-button" onclick="window.location.href='welcome.html'">Register</button>
+
+    </form>
+  </div>
+
+  <p class="signup">
+    Yes I have an account?
+    <a href="welcome.html">Login</a>
+  </p>
+
+  <script>
+
+    document.getElementById("backButton").onclick = () => {
+      window.location.href = 'acc.html';
+    };
+
+
+    const backBtn = document.getElementById("backButton");
+    window.addEventListener("scroll", () => {
+      backBtn.classList.toggle("hide", window.scrollY > 50);
+    });
+
+
+    document.getElementById("registerForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const pass = document.getElementById("Password").value;
+      const confirm = document.getElementById("Confirm-Password").value;
+
+      if (pass !== confirm) {
+        document.getElementById("error").textContent = "Passwords do not match!";
+      } else {
+        document.getElementById("error").textContent = "";
+        window.location.href = 'reset pass.html';
+      }
+    });
+  </script>
+</body>
+</html>
